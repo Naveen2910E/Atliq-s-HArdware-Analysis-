@@ -1,1 +1,0 @@
-# Atliq-s-HArdware-Analysis-
